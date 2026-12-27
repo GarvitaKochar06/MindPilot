@@ -4,13 +4,13 @@ A personal workspace for searching documents, planning tasks and tracking job ap
 
 ![MindPilot landing page](docs/landing.png)
 
-[Watch the 12-second walkthrough](docs/library.mp4) · [View the assistant](frontend/public/library.png)
+[Open MindPilot](https://nexus-ai-delta-rosy.vercel.app) · [View the assistant](frontend/public/library.png)
 
 ## Ask your documents
 
 Sign up, open **Second Brain** and upload a text-based PDF, TXT or Markdown file. Open **AI Assistant** and ask a question using terms from the document. Each result includes the filename, original passage and page number. Deleting a document removes its extracted text.
 
-![Search results with a citation to page two](frontend/public/library.png)
+![Sample search results with a citation to page two](frontend/public/library.png)
 
 The server splits pages into overlapping 100-word passages and ranks them by inverse-frequency weighted keyword overlap. With the quantized all-MiniLM-L6-v2 model installed, search combines cosine similarity and keyword overlap. The first query indexes passages locally. Without the model, keyword search remains available. Results include up to three passages.
 
