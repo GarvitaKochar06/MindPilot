@@ -1,4 +1,4 @@
-# NEXUS AI — Complete Database Architecture & Schema Specification
+# MindPilot — Complete Database Architecture & Schema Specification
 
 **Database Engine**: PostgreSQL 16+ with `pgvector` and `uuid-ossp` extensions  
 **Architecture**: Fully Normalized, Multi-Tenant with strict `user_id` foreign keys and Row-Level Isolation.

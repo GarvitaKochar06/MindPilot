@@ -1,8 +1,8 @@
-# Nexus AI
+# MindPilot
 
 A personal workspace for searching documents, planning tasks and tracking job applications. Built with Next.js 16, TypeScript, FastAPI and SQLAlchemy.
 
-![Nexus landing page](docs/landing.png)
+![MindPilot landing page](docs/landing.png)
 
 [Watch the 12-second walkthrough](docs/library.mp4) · [View the assistant](frontend/public/library.png)
 
@@ -46,7 +46,7 @@ npm ci
 npm run dev
 ```
 
-Open [Nexus](http://127.0.0.1:3000/signup). For a separate API host, configure NEXT_PUBLIC_API_URL before building and allow the web origin in backend CORS_ORIGINS.
+Open [MindPilot](http://127.0.0.1:3000/signup). For a separate API host, configure NEXT_PUBLIC_API_URL before building and allow the web origin in backend CORS_ORIGINS.
 
 ## Resume review and provider setup
 
@@ -83,5 +83,5 @@ This is a portfolio prototype. Before opening public uploads, add resource isola
 
 ## License
 
-Copyright © 2026 Nexus AI. All rights reserved.
+Copyright © 2026 MindPilot. All rights reserved.
 

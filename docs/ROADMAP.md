@@ -1,8 +1,8 @@
-# NEXUS AI — Master Development Roadmap & Business Feasibility
+# MindPilot — Master Development Roadmap & Business Feasibility
 
 ## 1. Development Phases & Milestones
 
-Nexus AI is executed in structured, verified increments to ensure robust architecture, high security, and functional completeness.
+MindPilot is executed in structured, verified increments to ensure robust architecture, high security, and functional completeness.
 
 ```mermaid
 flowchart LR
@@ -36,7 +36,7 @@ flowchart LR
 
 ## 2. External APIs & Operating Cost Model
 
-To protect operating margins and ensure sustainable unit economics, Nexus AI adheres to a strict multi-tier AI model strategy:
+To protect operating margins and ensure sustainable unit economics, MindPilot adheres to a strict multi-tier AI model strategy:
 
 ### AI Provider Unit Economics
 

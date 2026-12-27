@@ -17,7 +17,7 @@ def get_plans(db: Session = Depends(get_db)):
             {
                 "id": "free",
                 "tier": "free",
-                "name": "Nexus Explorer",
+                "name": "MindPilot Explorer",
                 "price_inr": 0.0,
                 "billing_period": "forever",
                 "ai_credits_monthly": 50,
@@ -31,7 +31,7 @@ def get_plans(db: Session = Depends(get_db)):
             {
                 "id": "plus_monthly",
                 "tier": "plus",
-                "name": "Nexus Plus",
+                "name": "MindPilot Plus",
                 "price_inr": 249.0,
                 "billing_period": "monthly",
                 "ai_credits_monthly": 300,
@@ -46,7 +46,7 @@ def get_plans(db: Session = Depends(get_db)):
             {
                 "id": "pro_monthly",
                 "tier": "pro",
-                "name": "Nexus Pro",
+                "name": "MindPilot Pro",
                 "price_inr": 599.0,
                 "billing_period": "monthly",
                 "ai_credits_monthly": 1000,

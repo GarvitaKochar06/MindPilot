@@ -1,10 +1,10 @@
-// Nexus AI Frontend & Backend Integration Verification Script
+// MindPilot Frontend & Backend Integration Verification Script
 import assert from "node:assert";
 
 const API_BASE = "http://127.0.0.1:8000/api/v1";
 
 async function runTests() {
-  console.log("=== Testing Nexus AI API Integration ===");
+  console.log("=== Testing MindPilot API Integration ===");
 
   // 1. Test Health
   const healthRes = await fetch("http://127.0.0.1:8000/health");
@@ -79,7 +79,7 @@ async function runTests() {
   assert.ok(pwdAnalysis.is_strong, "Strong password should be validated");
   console.log("✓ Cyber Hub Password Analyzer validated. Score:", pwdAnalysis.score);
 
-  console.log("\nALL NEXUS AI FRONTEND-BACKEND INTEGRATION TESTS PASSED SUCCESSFULLY!");
+  console.log("\nALL MindPilot FRONTEND-BACKEND INTEGRATION TESTS PASSED SUCCESSFULLY!");
 }
 
 runTests().catch((err) => {

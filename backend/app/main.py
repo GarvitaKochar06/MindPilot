@@ -26,7 +26,7 @@ def seed_initial_data():
             SubscriptionPlan(
                 id="free",
                 tier="free",
-                name="Nexus Explorer",
+                name="MindPilot Explorer",
                 price_inr=0.0,
                 billing_period="forever",
                 ai_credits_monthly=50,
@@ -35,7 +35,7 @@ def seed_initial_data():
             SubscriptionPlan(
                 id="plus_monthly",
                 tier="plus",
-                name="Nexus Plus",
+                name="MindPilot Plus",
                 price_inr=249.0,
                 billing_period="monthly",
                 ai_credits_monthly=300,
@@ -44,7 +44,7 @@ def seed_initial_data():
             SubscriptionPlan(
                 id="pro_monthly",
                 tier="pro",
-                name="Nexus Pro",
+                name="MindPilot Pro",
                 price_inr=599.0,
                 billing_period="monthly",
                 ai_credits_monthly=1000,
@@ -101,7 +101,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title=settings.PROJECT_NAME,
-    description="Nexus AI — Personal Intelligence Operating System Backend Services",
+    description="MindPilot — Personal Intelligence Operating System Backend Services",
     version="1.0.0",
     openapi_url=f"{settings.API_V1_STR}/openapi.json",
     lifespan=lifespan

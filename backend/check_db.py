@@ -1,6 +1,6 @@
 import os, sqlite3, sys, pathlib, json
 
-backend_dir = r'C:\Users\GARVITA\Desktop\Nexus_AI\backend'
+backend_dir = str(pathlib.Path(__file__).resolve().parent)
 os.chdir(backend_dir)
 
 live_db = os.path.abspath('nexus_ai.db')

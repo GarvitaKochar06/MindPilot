@@ -8,10 +8,10 @@ export default function ProjectHubPage() {
   const projects = [
     {
       id: "p-1",
-      title: "Nexus AI Operating System",
+      title: "MindPilot Operating System",
       description: "Full-stack personal AI workspace combining LifeOS, CareerOS, Second Brain RAG, and multi-tier AI routing.",
       technologies: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "pgvector"],
-      repoUrl: "https://github.com/alexvance/nexus-ai",
+      repoUrl: "https://github.com/GarvitaKochar06/MindPilot",
       skillsValidated: ["System Architecture", "RAG Orchestration", "FastAPI"],
     },
     {

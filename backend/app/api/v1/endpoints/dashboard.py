@@ -101,7 +101,7 @@ def get_dashboard_overview(db: Session = Depends(get_db), user=Depends(get_curre
         ),
         OpportunitySummary(
             id="opp-3",
-            company_name="Nexus AI Core",
+            company_name="MindPilot Core",
             job_title="Founding AI Platform Architect",
             match_score=98,
             location="Global Remote",
@@ -112,7 +112,7 @@ def get_dashboard_overview(db: Session = Depends(get_db), user=Depends(get_curre
 
     return DashboardOverviewResponse(
         user_name=user_name,
-        subscription_tier="Nexus Pro",
+        subscription_tier="MindPilot Pro",
         metrics=metrics,
         quick_stats=quick_stats,
         recent_activities=recent_activities,

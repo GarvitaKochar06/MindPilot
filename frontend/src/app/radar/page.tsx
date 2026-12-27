@@ -185,7 +185,7 @@ export default function OpportunityRadarPage() {
             <div className="p-3 rounded-xl bg-amber-950/20 border border-amber-500/30 text-[11px] text-amber-300 flex items-start gap-2">
               <ShieldCheck className="w-4 h-4 flex-shrink-0 text-amber-400 mt-0.5" />
               <span>
-                Nexus AI Assisted Apply never bypasses anti-bot rules or submits fabricated answers. You maintain full oversight before submission.
+                MindPilot Assisted Apply never bypasses anti-bot rules or submits fabricated answers. You maintain full oversight before submission.
               </span>
             </div>
 

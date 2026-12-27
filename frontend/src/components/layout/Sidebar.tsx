@@ -52,7 +52,7 @@ export function Sidebar() {
   return (
     <aside className="w-56 shrink-0 border-r border-slate-800 bg-slate-950/80 backdrop-blur-xl flex flex-col h-dvh sticky top-0 z-40 select-none">
       <Link href="/" className="flex h-16 items-center px-6 gap-3 border-b border-slate-800 text-lg font-semibold tracking-tight">
-        <span className="bg-cyan-500 text-slate-950 rounded-md px-2 font-serif italic">N</span>Nexus AI
+        <span className="bg-cyan-500 text-slate-950 rounded-md px-2 font-serif italic">M</span>MindPilot
       </Link>      {/* Navigation List */}
       <div className="flex-1 overflow-y-auto px-3 py-4 space-y-1">
         <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider px-3 mb-2">

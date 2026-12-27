@@ -53,7 +53,7 @@ export async function fetchDashboardOverview(): Promise<DashboardOverview> {
     console.warn("Backend API unavailable, using fallback state:", err);
     return {
       user_name: "Alex Vance",
-      subscription_tier: "Nexus Pro (Trial)",
+      subscription_tier: "MindPilot Pro (Trial)",
       metrics: {
         ai_credits_available: 85,
         active_tasks_count: 3,
@@ -107,7 +107,7 @@ export async function fetchDashboardOverview(): Promise<DashboardOverview> {
           required_skills: ["TypeScript", "Next.js", "FastAPI"],
         },
       ],
-      ai_greeting: "Welcome to Nexus AI. Your connected workspace is online.",
+      ai_greeting: "Welcome to MindPilot. Your connected workspace is online.",
       last_synced: new Date().toISOString(),
     };
   }

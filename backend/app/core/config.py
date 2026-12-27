@@ -6,7 +6,7 @@ import os
 import secrets
 
 class Settings(BaseSettings):
-    PROJECT_NAME: str = "Nexus AI"
+    PROJECT_NAME: str = "MindPilot"
     API_V1_STR: str = "/api/v1"
     ENVIRONMENT: str = "development"
     # In production, must be provided via SECRET_KEY environment variable (min. 32 chars)

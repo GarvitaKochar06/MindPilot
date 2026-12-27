@@ -76,7 +76,7 @@ export default function LoginPage() {
         {/* Brand header */}
         <div className="text-center space-y-2">
           <Link href="/" className="inline-flex items-center gap-3 mb-5 text-xl font-semibold tracking-tight">
-            <span className="bg-cyan-500 text-slate-950 rounded-md px-2 font-serif italic">N</span>Nexus AI
+            <span className="bg-cyan-500 text-slate-950 rounded-md px-2 font-serif italic">M</span>MindPilot
           </Link>
           <h1 className="text-2xl font-bold tracking-tight text-slate-100">
             Welcome back

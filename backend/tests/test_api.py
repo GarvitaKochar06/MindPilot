@@ -24,7 +24,7 @@ def test_billing_plans():
     assert "pro" in tier_names
 
 def test_password_analyzer():
-    response = client.post("/api/v1/cyber-hub/password-analyzer", json={"password": "Nexus#Secure2026"})
+    response = client.post("/api/v1/cyber-hub/password-analyzer", json={"password": "MindPilot#Secure2026"})
     assert response.status_code == 200
     data = response.json()
     assert data["is_strong"] is True

@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/context/ThemeContext";
 import { AuthProvider } from "@/context/AuthContext";
 
 export const metadata: Metadata = {
-  title: "Nexus AI — Personal Intelligence Operating System",
+  title: "MindPilot — Personal Intelligence Operating System",
   description: "Your Personal Intelligence. One Connected Workspace.",
 };
 

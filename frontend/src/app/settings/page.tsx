@@ -65,7 +65,7 @@ export default function SettingsPage() {
             </div>
             <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
               <span className="text-slate-500">Email Address</span>
-              <div className="font-semibold text-slate-200">{user?.email || "pioneer@nexusai.dev"}</div>
+              <div className="font-semibold text-slate-200">{user?.email || "user@example.com"}</div>
             </div>
           </div>
         </div>
@@ -123,7 +123,7 @@ export default function SettingsPage() {
           </div>
 
           <p className="text-xs text-slate-400 leading-relaxed">
-            Nexus AI remembers your career milestones, task habits, and explicit preferences to provide personalized context. You have total authority to pause or purge this data at any time.
+            MindPilot remembers your career milestones, task habits, and explicit preferences to provide personalized context. You have total authority to pause or purge this data at any time.
           </p>
 
           <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-4">
@@ -169,7 +169,7 @@ export default function SettingsPage() {
 
         {/* 4. Session & Logout */}
         <div className="pt-4 flex justify-between items-center text-xs text-slate-500">
-          <span>Nexus AI Personal OS • Build 2026.11.22</span>
+          <span>MindPilot Personal OS • Build 2026.11.22</span>
           {user && (
             <button
               onClick={logout}

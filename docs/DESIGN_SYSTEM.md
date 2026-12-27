@@ -1,4 +1,4 @@
-# NEXUS AI — UI/UX Design System Specification
+# MindPilot — UI/UX Design System Specification
 
 ## 1. Visual Identity & Brand Concept
 
@@ -55,11 +55,11 @@
 
 ## 4. Layout Architecture
 
-The Nexus AI master workspace is structured around a **3-Zone Layout**:
+The MindPilot master workspace is structured around a **3-Zone Layout**:
 
 ```
 +-----------------------------------------------------------------------------------------+
-| [NEXUS LOGO]   | Search (Ctrl+K)              | [AI Credits: 45] [Notifications] [User] | TopBar
+| [MindPilot LOGO]   | Search (Ctrl+K)              | [AI Credits: 45] [Notifications] [User] | TopBar
 +----------------+------------------------------+-----------------------------------------+
 | [Side Nav]     |                                                                        |
 | - Dashboard    |                                                                        |

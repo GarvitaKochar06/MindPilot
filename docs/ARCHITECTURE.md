@@ -1,6 +1,6 @@
-# NEXUS AI — Master Product Architecture Specification
+# MindPilot — Master Product Architecture Specification
 
-**Product**: NEXUS AI  
+**Product**: MindPilot
 **Tagline**: *Your Personal Intelligence. One Connected Workspace.*  
 **Category**: Personal AI Operating System  
 **Status**: Architecture & Design Phase (Phase 1 Baseline)  
@@ -9,7 +9,7 @@
 
 ## 1. System Overview & Vision
 
-Nexus AI is designed as a unified Personal AI Operating System. Rather than functioning as a collection of disjointed tools or a superficial wrapper around an LLM, Nexus AI unifies **Productivity (LifeOS)**, **Career Intelligence (CareerOS & Resume Engine)**, **Knowledge Retrieval (Second Brain & RAG)**, **Automated Action Engine**, and **Autonomous Opportunity Matching** atop a shared **Personal Memory Engine** and **Knowledge Graph**.
+MindPilot is designed as a unified Personal AI Operating System. Rather than functioning as a collection of disjointed tools or a superficial wrapper around an LLM, MindPilot unifies **Productivity (LifeOS)**, **Career Intelligence (CareerOS & Resume Engine)**, **Knowledge Retrieval (Second Brain & RAG)**, **Automated Action Engine**, and **Autonomous Opportunity Matching** atop a shared **Personal Memory Engine** and **Knowledge Graph**.
 
 ```mermaid
 flowchart TB
@@ -26,7 +26,7 @@ flowchart TB
         Audit["Audit & Security Logger"]
     end
 
-    subgraph CoreBackend ["Nexus Core Services (FastAPI Modular Monolith)"]
+    subgraph CoreBackend ["MindPilot Core Services (FastAPI Modular Monolith)"]
         LifeOS["LifeOS Service (Planner, Tasks, Habits, Calendar)"]
         CareerOS["CareerOS Service (Profile, Skills, Roadmaps)"]
         ResumeEngine["Resume Intelligence Engine (ATS, Parser, PDF Generator)"]
@@ -37,7 +37,7 @@ flowchart TB
         AdminEngine["Owner & Admin Dashboard (Revenue, AI Costs, Retention)"]
     end
 
-    subgraph AILayer ["Nexus Personal Intelligence Layer"]
+    subgraph AILayer ["MindPilot Personal Intelligence Layer"]
         Orchestrator["AI Orchestrator & Model Router"]
         GeminiAdapter["Gemini API Adapter (Flash 2.0 / Pro)"]
         OpenAIAdapter["OpenAI API Adapter (GPT-4o / Text-Embedding-3)"]
@@ -84,7 +84,7 @@ flowchart TB
 
 | Module | Core Purpose | Primary Integrations & Storage |
 | :--- | :--- | :--- |
-| **Nexus Core & Chat** | Central conversational interface with multi-modal memory access | Memory Engine, Vector DB, Chat History |
+| **MindPilot Core & Chat** | Central conversational interface with multi-modal memory access | Memory Engine, Vector DB, Chat History |
 | **Personal Memory Engine** | Explicit & inferred user preferences, facts, achievements, goals | `memories` table, vector embeddings, audit trail |
 | **LifeOS** | Daily/weekly planner, time-blocking, task management, habit tracker | `tasks`, `habits`, `schedules`, calendar sync |
 | **CareerOS** | Master career portfolio, education, work experience, skill graphs | `user_profiles`, `skills`, `experiences`, `skill_evidence` |
@@ -93,7 +93,7 @@ flowchart TB
 | **Second Brain** | Semantic document storage, chunking, RAG-based Q&A, flashcards | `documents`, `document_chunks`, pgvector |
 | **Project & Learning Hub** | Project tracking, GitHub linking, study roadmaps, revision schedules | `projects`, `learning_paths`, `certificates` |
 | **Cyber Hub** | Defensive privacy audit, password strength analyzer, URL phishing checks | Local heuristics, cryptographic hash verification |
-| **Universal Capture** | Save to Nexus via web share, quick notes, bookmark processor | Asynchronous background workers |
+| **Universal Capture** | Save to MindPilot via web share, quick notes, bookmark processor | Asynchronous background workers |
 | **Billing & Credits** | Subscription tiers, AI wallet, transaction ledger, invoice generation | Razorpay / Cashfree sandbox webhook processor |
 | **Admin Analytics** | Real-time MRR/ARR, token expenditure, DAU/MAU, unit economics | Timeseries rollups, aggregations |
 

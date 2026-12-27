@@ -15,7 +15,8 @@ if config.config_file_name is not None:
 
 # add your model's MetaData object here
 # for 'autogenerate' support
-sys.path.append('C:/Users/GARVITA/Desktop/Nexus_AI/backend')
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
 from app.core.database import Base  # noqa: E402
 
 target_metadata = Base.metadata

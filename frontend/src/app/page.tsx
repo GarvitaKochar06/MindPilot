@@ -24,7 +24,7 @@ export default function LandingPage() {
   return <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
     <nav className="h-20 flex items-center gap-4 sm:gap-7 border-b border-slate-700 text-sm">
       <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight text-xl mr-auto">
-        <span className="bg-cyan-500 text-slate-950 rounded-md px-2 font-serif italic">N</span>Nexus AI
+        <span className="bg-cyan-500 text-slate-950 rounded-md px-2 font-serif italic">M</span>MindPilot
       </Link>
       <a className="hidden md:block" href="#features">Workspace</a>
       <a href="#pricing">Plans</a>
@@ -77,7 +77,7 @@ export default function LandingPage() {
       </div>
     </section>
     <footer className="py-8 flex flex-wrap gap-6 text-sm text-slate-400">
-      <span className="mr-auto">Nexus AI</span><Link href="/dashboard">Dashboard</Link><Link href="/settings">Settings</Link><Link href="/login">Sign in</Link>
+      <span className="mr-auto">MindPilot</span><Link href="/dashboard">Dashboard</Link><Link href="/settings">Settings</Link><Link href="/login">Sign in</Link>
     </footer>
   </div>;
 }

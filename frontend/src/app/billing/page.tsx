@@ -73,7 +73,7 @@ export default function BillingPage() {
                 Active
               </span>
             </div>
-            <div className="text-2xl font-bold text-slate-100">Nexus Pro Tier</div>
+            <div className="text-2xl font-bold text-slate-100">MindPilot Pro Tier</div>
             <p className="text-xs text-slate-400 leading-relaxed">
               Full access to ATS Resume Intelligence, Opportunity Radar, Second Brain RAG, and LifeOS Planner.
             </p>
@@ -135,7 +135,7 @@ export default function BillingPage() {
             {/* Plus */}
             <div className="p-6 rounded-xl border border-slate-800 bg-slate-900/40 space-y-4 flex flex-col justify-between">
               <div className="space-y-2">
-                <div className="text-xs font-semibold text-cyan-400 uppercase">Nexus Plus</div>
+                <div className="text-xs font-semibold text-cyan-400 uppercase">MindPilot Plus</div>
                 <div className="text-2xl font-bold text-slate-100">₹249 <span className="text-xs text-slate-400">/ mo</span></div>
                 <p className="text-xs text-slate-400">Full career acceleration & memory.</p>
                 <ul className="text-xs text-slate-300 space-y-2 pt-2">
@@ -166,7 +166,7 @@ export default function BillingPage() {
             {/* Pro */}
             <div className="p-6 rounded-xl border border-cyan-500/40 bg-slate-900/80   space-y-4 flex flex-col justify-between">
               <div className="space-y-2">
-                <div className="text-xs font-semibold text-cyan-400 uppercase">Nexus Pro</div>
+                <div className="text-xs font-semibold text-cyan-400 uppercase">MindPilot Pro</div>
                 <div className="text-2xl font-bold text-slate-100">₹599 <span className="text-xs text-slate-400">/ mo</span></div>
                 <p className="text-xs text-slate-400">High-volume opportunity radar.</p>
                 <ul className="text-xs text-slate-300 space-y-2 pt-2">
